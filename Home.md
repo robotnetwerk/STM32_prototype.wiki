@@ -3,12 +3,12 @@ Welcome to the STM32_prototype wiki!
 ### STM32 Project Plan
 
 #### 1. Lezen en Schrijven van de SD-kaart
-- [ ] **Hardware Voorbereiding**
-  - [ ] Verbind de SD-kaartmodule met de STM32.
+- [-] **Hardware Voorbereiding**
+  - [x] Verbind de SD-kaartmodule met de STM32.
   - [ ] Controleer de pinconfiguratie in STM32CubeMX.
 - [ ] **Software Voorbereiding**
-  - [ ] Installeer en configureer de FATFS middleware in STM32CubeMX.
-  - [ ] Genereer het code-framework.
+  - [x] Installeer en configureer de FATFS middleware in STM32CubeMX.
+  - [x] Genereer het code-framework.
 - [ ] **Implementatie**
   - [ ] Schrijf functies voor het initialiseren van de SD-kaart, lezen en schrijven van bestanden:
     ```c
