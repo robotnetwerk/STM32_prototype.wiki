@@ -6,7 +6,7 @@ Welcome to the STM32_prototype wiki!
 - [-] **Hardware Voorbereiding**
   - [x] Verbind de SD-kaartmodule met de STM32.
   - [ ] Controleer de pinconfiguratie in STM32CubeMX.
-- [ ] **Software Voorbereiding**
+- [x] **Software Voorbereiding**
   - [x] Installeer en configureer de FATFS middleware in STM32CubeMX.
   - [x] Genereer het code-framework.
 - [ ] **Implementatie**
@@ -32,13 +32,13 @@ Welcome to the STM32_prototype wiki!
   - [ ] Voer tests uit om te controleren of bestanden correct kunnen worden gelezen en geschreven naar de SD-kaart.
 
 #### 2. Controle en Interactie met Nextion Display via UART
-- [ ] **Hardware Voorbereiding**
-  - [ ] Verbind het Nextion display met de STM32 via UART.
-- [ ] **Software Voorbereiding**
-  - [ ] Configureer UART in STM32CubeMX.
-  - [ ] Genereer het code-framework.
-- [ ] **Implementatie**
-  - [ ] Schrijf functies om commando's naar het Nextion display te sturen:
+- [x] **Hardware Voorbereiding**
+  - [x] Verbind het Nextion display met de STM32 via UART.
+- [x] **Software Voorbereiding**
+  - [x] Configureer UART in STM32CubeMX.
+  - [x] Genereer het code-framework.
+- [x] **Implementatie**
+  - [x] Schrijf functies om commando's naar het Nextion display te sturen:
     ```c
     void Nextion_SendCommand(char* cmd) {
       char buf[64];
