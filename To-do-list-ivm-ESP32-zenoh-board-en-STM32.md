@@ -1,0 +1,4 @@
+- integratie van STM32 code
+- Factuur maken voor uren
+- ESP32 zenoh in vs-code platformio
+- ai op 2e orin
