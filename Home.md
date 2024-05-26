@@ -97,11 +97,11 @@ Welcome to the STM32_prototype wiki!
 #### 5. LED Aansturing via I2C IO Expander (PCA965)
 - [x] **Hardware Voorbereiding**
   - [x] Verbind de PCA965 I2C IO expander met de STM32. PD12==I2C4_SCL PD13=I2C4_SDA
-- [ ] **Software Voorbereiding**
+- [x] **Software Voorbereiding**
   - [x] Configureer I2C in STM32CubeMX.
   - [x] Genereer het code-framework.
-- [ ] **Implementatie**
-  - [ ] Schrijf functies om de LEDs aan te sturen via de PCA965:
+- [x] **Implementatie**
+  - [x] Schrijf functies om de LEDs aan te sturen via de PCA965:
     ```c
     HAL_I2C_Master_Transmit(&hi2c1, PCA965_ADDR, data, data_length, HAL_MAX_DELAY);
     ```
